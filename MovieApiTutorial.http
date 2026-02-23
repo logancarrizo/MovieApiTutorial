@@ -1,0 +1,6 @@
+@MovieApiTutorial_HostAddress = http://localhost:5014
+
+GET {{MovieApiTutorial_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
